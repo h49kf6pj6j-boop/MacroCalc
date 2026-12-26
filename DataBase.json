@@ -1,3 +1,14 @@
 {
-    "CFMWhey - LeeSport": {"calories": 410.0, "protein": 76.0, "carbs": 3.5, "fat": 8.0}
+    "CFMWhey - LeeSport": {
+        "calories": 410.0,
+        "protein": 76.0,
+        "carbs": 3.5,
+        "fat": 8.0
+    },
+    "Pralines du Confiseur - Frey": {
+        "calories": 579.0,
+        "protein": 5.5,
+        "carbs": 48.0,
+        "fat": 40.0
+    }
 }
